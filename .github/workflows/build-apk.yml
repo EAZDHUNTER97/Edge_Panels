@@ -17,11 +17,11 @@ jobs:
           gradle-version: '8.7'
       - name: Descargar proyecto
         run: |
-          curl -L -o edge-panels.zip "https://muse.ai/files/824042114126381/1188942063642862/o2xf3kbu5n5cmwjzeayf0c50/edge-panels-v2.zip"
+          curl -L -o edge-panels.zip "https://muse.ai/files/824042114126381/41817440634521759/mree8ul1muola6f49iu0kxv8/edge-panels-v3.zip"
           unzip -o edge-panels.zip
       - name: Compilar
         working-directory: edge-panels
-        run: gradle assembleDebug
+        run: gradle assembleDebug --stacktrace
       - uses: actions/upload-artifact@v4
         with:
           name: edge-panels-apk
