@@ -17,7 +17,7 @@ jobs:
           gradle-version: '8.7'
       - name: Descargar proyecto
         run: |
-          curl -L -o edge-panels.zip "https://muse.ai/files/824042114126381/1159303856738474/piod6egcp0ep9ipas96rsas2/edge-panels-v6.zip"
+          curl -L -o edge-panels.zip "https://muse.ai/files/824042114126381/1055857010878949/wi1wcp7ug3bmohx5cp8pkzek/edge-panels-v7.zip"
           unzip -o edge-panels.zip
       - name: Compilar
         working-directory: edge-panels
